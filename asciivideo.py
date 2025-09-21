@@ -223,21 +223,6 @@ if __name__ == "__main__":
         fps=120 # and this
     )
     
-    # 2. Или упрощенная версия
-    # converter = SimpleColorVideoToASCII(
-    #     video_path=video_path,
-    #     width=80,
-    #     height=40,
-    #     fps=15
-    # )
-    
-    # 3. Или умная версия с проверкой цвета
-    # converter = SmartVideoToASCII(
-    #     video_path=video_path,
-    #     width=80,
-    #     height=40,
-    #     fps=15,
-    #     color=True  # False для черно-белого
-    # )
+
     
     converter.convert_video()
