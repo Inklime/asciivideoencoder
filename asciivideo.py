@@ -215,12 +215,12 @@ if __name__ == "__main__":
     
     # Выберите одну из версий:
     
-    # 1. Цветная версия (исправленная)
+    # 1. Цветная версия
     converter = ColorVideoToASCII(
         video_path=video_path,
-        width=80,
-        height=40,
-        fps=120
+        width=80,# you can change this
+        height=40, # this
+        fps=120 # and this
     )
     
     # 2. Или упрощенная версия
